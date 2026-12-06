@@ -1,23 +1,16 @@
-<div align="center">
+![HEX over Los Santos, from sunset to moonlight](./dusk.svg)
 
-<img src="./wave.svg" width="100%" alt="Hex" />
+### I build for FiveM roleplay servers.
 
-### Full-stack developer · FiveM · UI design
+I work on both ends of a player action. Handing over a set of car keys should take a couple of clicks. Behind the scenes, the server has to check who can give them away and remember who can drive after a reconnect.
 
-I build roleplay systems in Lua and design the menus, inventories, and HUDs players use in game.
+<img align="left" width="44" src="./crate.svg" alt=""/>
 
-[Repositories](https://github.com/vhex-commits?tab=repositories) &nbsp;·&nbsp; [Stars](https://github.com/vhex-commits?tab=stars) &nbsp;·&nbsp; [Los Santos artwork](./skyline.jpg)
+**Game systems** &nbsp; `Lua` `MySQL`  
+Inventories, permissions, and persistent player data for QBCore and ESX.
 
-<br>
+<img align="left" width="44" src="./screen.svg" alt=""/>
 
-<img src="https://skillicons.dev/icons?i=lua,mysql,git,github&amp;theme=dark" alt="Lua, MySQL, Git, GitHub" /> <img src="https://skillicons.dev/icons?i=ts,js,react,css&amp;theme=dark" alt="TypeScript, JavaScript, React, CSS" />
+**Player interfaces** &nbsp; `React` `TypeScript`  
+FiveM NUI menus and HUDs that leave room for the game.
 
-<br><br>
-
-**Currently building**
-
-QBCore &amp; ESX resources &nbsp;·&nbsp; Server-side inventory logic &nbsp;·&nbsp; FiveM NUI
-
-<img src="./arcade.svg" width="100%" alt="A violet snake collects green dots around a pixel-art HEX logo." />
-
-</div>
