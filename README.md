@@ -1,8 +1,23 @@
-![Hex against the Los Santos skyline at sunset](./skyline.jpg)
+<div align="center">
 
-### I’m Hex. I build for FiveM.
+<img src="./wave.svg" width="100%" alt="Hex" />
 
-I work on both sides of a roleplay server. Take an inventory transfer. I want players to see where an item went at a glance, and the server to move it exactly once, even if someone clicks twice or disconnects.
+### Full-stack developer · FiveM · UI design
 
-**Server** &nbsp; `Lua` `MySQL` `QBCore` `ESX`  
-**In-game UI** &nbsp; `FiveM NUI` `React` `TypeScript` `CSS`
+I build roleplay systems in Lua and design the menus, inventories, and HUDs players use in game.
+
+[Repositories](https://github.com/vhex-commits?tab=repositories) &nbsp;·&nbsp; [Stars](https://github.com/vhex-commits?tab=stars) &nbsp;·&nbsp; [Los Santos artwork](./skyline.jpg)
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=lua,mysql,git,github&amp;theme=dark" alt="Lua, MySQL, Git, GitHub" /> <img src="https://skillicons.dev/icons?i=ts,js,react,css&amp;theme=dark" alt="TypeScript, JavaScript, React, CSS" />
+
+<br><br>
+
+**Currently building**
+
+QBCore &amp; ESX resources &nbsp;·&nbsp; Server-side inventory logic &nbsp;·&nbsp; FiveM NUI
+
+<img src="./arcade.svg" width="100%" alt="A violet snake collects green dots around a pixel-art HEX logo." />
+
+</div>
