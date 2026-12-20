@@ -1,0 +1,25 @@
+name: Refresh contribution snake
+on:
+  schedule:
+    - cron: '37 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - run: node calendar.mjs
+      - name: Publish only changed artwork
+        run: |
+          git fetch origin calendar
+          git worktree add --detach ../art FETCH_HEAD
+          cp snake.svg ../art/
+          cd ../art
+          git add snake.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public calendar'
+            git push origin HEAD:calendar
+          fi
