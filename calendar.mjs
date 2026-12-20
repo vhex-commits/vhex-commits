@@ -32,14 +32,14 @@ const step = 0.067;
 const duration = (route.length*step).toFixed(3);
 const move = ([x,y]) => 'translate('+(x*16+9)+'px,'+(y*16+9)+'px)';
 let css = `
-.empty{fill:#e9e7ec}.mark{fill:#c5adc0}
-@media(prefers-color-scheme:dark){.empty{fill:#22242e}.mark{fill:#59364f}}
+.empty{fill:#e9edf1}.mark{fill:#a4b4bc}
+@media(prefers-color-scheme:dark){.empty{fill:#20262d}.mark{fill:#485764}}
 @media(prefers-reduced-motion:no-preference){
 .body{animation:run ${duration}s linear infinite}
 @keyframes run{${[...route,route[0]].map((p,i)=>pct(i)+'{transform:'+move(p)+'}').join('')}}
 `;
 let tiles = '', snake = '';
-const levels = ['','#ff9ece','#ff73b8','#f54296','#db166d'];
+const levels = ['','#aceebb','#4ac978','#21a55b','#137849'];
 route.forEach(([x,y],i)=>{
   const level = cells.get([x,y].join());
   if(level===undefined) return;
@@ -53,7 +53,7 @@ route.forEach(([x,y],i)=>{
 });
 for(let i=10;i>=0;i--){
   const s = 14-i*.7;
-  snake += `<g class="body" style="transform:${move(route[30-i])};animation-delay:${i*step-duration}s"><rect x="${6-s/2}" y="${6-s/2}" width="${s}" height="${s}" rx="4" fill="hsl(330,100%,${56+i*2.4}%)"/>${i?'':'<circle cx="4" cy="4" r="1.5"/><circle cx="8" cy="8" r="1.5"/>'}</g>`;
+  snake += `<g class="body" style="transform:${move(route[30-i])};animation-delay:${i*step-duration}s"><rect x="${6-s/2}" y="${6-s/2}" width="${s}" height="${s}" rx="4" fill="hsl(149,85%,${72-i*3.6}%)"/>${i?'':'<circle cx="4" cy="4" r="1.5"/><circle cx="8" cy="8" r="1.5"/>'}</g>`;
 }
 const w = (cols+1)*16+14;
 writeFileSync('snake.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="142" viewBox="0 0 ${w} 142"><style>${css}}</style>${tiles}${snake}</svg>\n`);
