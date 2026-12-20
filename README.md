@@ -16,6 +16,6 @@ I build roleplay systems in Lua, script Roblox games in Luau, and design the men
 
 QBCore &amp; ESX &nbsp; / &nbsp; React &amp; Svelte &nbsp; / &nbsp; MySQL
 
-<img src="https://raw.githubusercontent.com/vhex-commits/vhex-commits/calendar/snake.svg" width="100%" alt="A pink snake winds through my public GitHub contributions. Muted tiles spell HEX." />
+<img src="https://raw.githubusercontent.com/vhex-commits/vhex-commits/refs/heads/calendar/snake.svg" width="100%" alt="A pink snake winds through my public GitHub contributions. Muted tiles spell HEX." />
 
 </div>
