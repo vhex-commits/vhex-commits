@@ -2,10 +2,6 @@
 
 <img src="./silver.svg" width="100%" alt="Hex" />
 
-### Full-stack developer · FiveM &amp; Roblox
-
-I build multiplayer games, from server-side inventory and permissions to player menus and HUDs.
-
 [Repositories](https://github.com/vhex-commits?tab=repositories) &nbsp; · &nbsp; [Los Santos skyline](https://github.com/vhex-commits/vhex-commits/blob/main/dusk.svg)
 
 <br>
