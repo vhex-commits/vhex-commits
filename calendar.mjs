@@ -56,5 +56,5 @@ for(let i=10;i>=0;i--){
   snake += `<g class="body" style="transform:${move(route[30-i])};animation-delay:${i*step-duration}s"><rect x="${6-s/2}" y="${6-s/2}" width="${s}" height="${s}" rx="4" fill="hsl(149,85%,${72-i*3.6}%)"/>${i?'':'<circle cx="4" cy="4" r="1.5"/><circle cx="8" cy="8" r="1.5"/>'}</g>`;
 }
 const w = (cols+1)*16+14;
-writeFileSync('snake.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="142" viewBox="0 0 ${w} 142"><style>${css}}</style>${tiles}${snake}</svg>\n`);
+writeFileSync('mint.svg',`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="142" viewBox="0 0 ${w} 142"><style>${css}}</style>${tiles}${snake}</svg>\n`);
 console.log(days.length, 'days;',days.filter(d=>d[1]).length,'active');

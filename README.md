@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hex.svg?v=2" width="100%" alt="Hex" />
+<img src="./silver.svg" width="100%" alt="Hex" />
 
 ### Full-stack developer · FiveM &amp; Roblox
 
@@ -16,6 +16,6 @@ I build multiplayer games, from server-side inventory and permissions to player 
 
 QBCore · ESX · React · MySQL
 
-<img src="https://raw.githubusercontent.com/vhex-commits/vhex-commits/refs/heads/calendar/snake.svg?theme=green" width="100%" alt="A green snake winds through my public GitHub contributions. Muted tiles spell HEX." />
+<img src="https://raw.githubusercontent.com/vhex-commits/vhex-commits/refs/heads/calendar/mint.svg" width="100%" alt="A green snake winds through my public GitHub contributions. Muted tiles spell HEX." />
 
 </div>
