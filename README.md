@@ -2,8 +2,6 @@
 
 <img src="./silver.svg" width="100%" alt="Hex" />
 
-[Repositories](https://github.com/vhex-commits?tab=repositories) &nbsp; · &nbsp; [Los Santos skyline](https://github.com/vhex-commits/vhex-commits/blob/main/dusk.svg)
-
 <br>
 
 <img src="https://skillicons.dev/icons?i=lua,robloxstudio,js,ts,react,svelte&amp;theme=dark" alt="Lua, Roblox Studio, JavaScript, TypeScript, React, Svelte" /> <img src="https://skillicons.dev/icons?i=html,css,mysql,py,powershell&amp;theme=dark" alt="HTML, CSS, MySQL, Python, PowerShell" />
