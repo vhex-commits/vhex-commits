@@ -7,6 +7,6 @@
 <img src="./stack.svg" width="100%" alt="Stack: TypeScript, JavaScript, React, Next.js, Svelte, Tailwind, Node.js, Bun, MySQL, Docker, Lua, Luau, Python, C# and .NET, FiveM, Roblox." />
 </picture></p>
 
-<p><img src="https://raw.githubusercontent.com/vhex-commits/vhex-commits/refs/heads/calendar/hex-snake.svg" width="100%" alt="An indigo snake winds through my GitHub contributions and lights up tiles that spell HEX." /></p>
+<p><img src="./snake.svg" width="100%" alt="An indigo snake winds through a grid of tiles and lights up HEX." /></p>
 
 </div>
