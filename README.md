@@ -1,15 +1,16 @@
 <div align="center">
 
-<img src="./silver.svg" width="100%" alt="Hex" />
+<img src="./banner.svg" width="100%" alt="Hex" />
 
-<br>
+<br><br>
 
-<img src="https://skillicons.dev/icons?i=lua,robloxstudio,js,ts,react,svelte&amp;theme=dark" alt="Lua, Roblox Studio, JavaScript, TypeScript, React, Svelte" /> <img src="https://skillicons.dev/icons?i=html,css,mysql,py,powershell&amp;theme=dark" alt="HTML, CSS, MySQL, Python, PowerShell" />
+<picture>
+<source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/vhex-commits/vhex-commits/main/stack-phone.svg" />
+<img src="./stack.svg" width="100%" alt="Stack: TypeScript, JavaScript, React, Next.js, Svelte, Tailwind, Node.js, Bun, MySQL, Docker, Lua, Luau, Python, C# and .NET, FiveM, Roblox." />
+</picture>
 
-**Lua · Luau · JavaScript · TypeScript · Svelte · HTML · CSS · Python · PowerShell**
+<br><br>
 
-QBCore · ESX · React · MySQL
-
-<img src="https://raw.githubusercontent.com/vhex-commits/vhex-commits/refs/heads/calendar/mint.svg" width="100%" alt="A green snake winds through my public GitHub contributions. Muted tiles spell HEX." />
+<img src="https://raw.githubusercontent.com/vhex-commits/vhex-commits/refs/heads/calendar/hex-snake.svg" width="100%" alt="An indigo snake winds through my GitHub contributions and lights up tiles that spell HEX." />
 
 </div>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="166" viewBox="0 0 900 166">
+<defs>
+  <linearGradient id="night"><stop stop-color="#0e0f24"/><stop offset=".5" stop-color="#02030a"/><stop offset="1" stop-color="#0e0f24"/></linearGradient>
+  <linearGradient id="wave"><stop stop-color="#d9daf6"/><stop offset=".48" stop-color="#8587c8"/><stop offset="1" stop-color="#43447a" stop-opacity="0"/></linearGradient>
+  <g id="lines" fill="none" stroke="url(#wave)" stroke-width="1.1">
+    <path opacity="1.000" d="M-5 100 C120 -65 180 227 385 85"/>
+    <path opacity="0.969" d="M-5 97 C120 -59 180 220 385 88"/>
+    <path opacity="0.938" d="M-5 94 C120 -53 180 213 385 91"/>
+    <path opacity="0.907" d="M-5 91 C120 -47 180 206 385 94"/>
+    <path opacity="0.876" d="M-5 88 C120 -41 180 199 385 97"/>
+    <path opacity="0.845" d="M-5 85 C120 -35 180 192 385 100"/>
+    <path opacity="0.814" d="M-5 82 C120 -29 180 185 385 103"/>
+    <path opacity="0.783" d="M-5 79 C120 -23 180 178 385 106"/>
+    <path opacity="0.752" d="M-5 76 C120 -17 180 171 385 109"/>
+    <path opacity="0.721" d="M-5 73 C120 -11 180 164 385 112"/>
+    <path opacity="0.690" d="M-5 70 C120 -5 180 157 385 115"/>
+    <path opacity="0.659" d="M-5 67 C120 1 180 150 385 118"/>
+    <path opacity="0.628" d="M-5 64 C120 7 180 143 385 121"/>
+    <path opacity="0.597" d="M-5 61 C120 13 180 136 385 124"/>
+    <path opacity="0.566" d="M-5 58 C120 19 180 129 385 127"/>
+    <path opacity="0.535" d="M-5 55 C120 25 180 122 385 130"/>
+    <path opacity="0.504" d="M-5 52 C120 31 180 115 385 133"/>
+    <path opacity="0.473" d="M-5 49 C120 37 180 108 385 136"/>
+    <path opacity="0.442" d="M-5 46 C120 43 180 101 385 139"/>
+    <path opacity="0.411" d="M-5 43 C120 49 180 94 385 142"/>
+    <path opacity="0.380" d="M-5 40 C120 55 180 87 385 145"/>
+    <path opacity="0.349" d="M-5 37 C120 61 180 80 385 148"/>
+    <path opacity="0.318" d="M-5 34 C120 67 180 73 385 151"/>
+    <path opacity="0.287" d="M-5 31 C120 73 180 66 385 154"/>
+  </g>
+</defs>
+<rect width="900" height="166" rx="14" fill="url(#night)"/>
+<use href="#lines"/><use href="#lines" transform="rotate(180 450 83)"/>
+<text x="450" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="70" letter-spacing="-4" fill="#fff">Hex<tspan fill="#8c8ee6">.</tspan></text>
+</svg>
